@@ -60,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0283-move-zeroes](https://github.com/dheerajj4545/DSA-Questions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0287-find-the-duplicate-number) |
 | [0289-game-of-life](https://github.com/dheerajj4545/DSA-Questions/tree/master/0289-game-of-life) |
+| [0321-create-maximum-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0321-create-maximum-number) |
 | [0349-intersection-of-two-arrays](https://github.com/dheerajj4545/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/dheerajj4545/DSA-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0410-split-array-largest-sum](https://github.com/dheerajj4545/DSA-Questions/tree/master/0410-split-array-largest-sum) |
@@ -470,6 +471,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0234-palindrome-linked-list](https://github.com/dheerajj4545/DSA-Questions/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/dheerajj4545/DSA-Questions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0287-find-the-duplicate-number) |
+| [0321-create-maximum-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0321-create-maximum-number) |
 | [0349-intersection-of-two-arrays](https://github.com/dheerajj4545/DSA-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/dheerajj4545/DSA-Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/dheerajj4545/DSA-Questions/tree/master/0876-middle-of-the-linked-list) |
@@ -483,6 +485,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/dheerajj4545/DSA-Questions/tree/master/0011-container-with-most-water) |
 | [0134-gas-station](https://github.com/dheerajj4545/DSA-Questions/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0179-largest-number) |
+| [0321-create-maximum-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0321-create-maximum-number) |
 | [0410-split-array-largest-sum](https://github.com/dheerajj4545/DSA-Questions/tree/master/0410-split-array-largest-sum) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/dheerajj4545/DSA-Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/dheerajj4545/DSA-Questions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -626,6 +629,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0150-evaluate-reverse-polish-notation](https://github.com/dheerajj4545/DSA-Questions/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/dheerajj4545/DSA-Questions/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/dheerajj4545/DSA-Questions/tree/master/0234-palindrome-linked-list) |
+| [0321-create-maximum-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0321-create-maximum-number) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/dheerajj4545/DSA-Questions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/dheerajj4545/DSA-Questions/tree/master/1021-remove-outermost-parentheses) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/dheerajj4545/DSA-Questions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
@@ -635,6 +639,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/dheerajj4545/DSA-Questions/tree/master/0042-trapping-rain-water) |
+| [0321-create-maximum-number](https://github.com/dheerajj4545/DSA-Questions/tree/master/0321-create-maximum-number) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/dheerajj4545/DSA-Questions/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Matrix
 |  |
